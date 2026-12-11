@@ -12,7 +12,7 @@ app.listen(4000, () => {
     console.log("yes ilistend in 4000");
 })
 
-mongoose.connect("mongodb+srv://mohanad:mohanad123123@cluster0.yc8k8k7.mongodb.net/?appName=Cluster0").then((res) => {
+mongoose.connect("mongodb+srv://mohanad:123123123123@cluster0.yc8k8k7.mongodb.net/?compressors=zlib").then((res) => {
     console.log("connected Successfully");
 
 }).catch(console.error("error"))

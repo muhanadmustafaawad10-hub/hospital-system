@@ -56,7 +56,7 @@ const Registing = ({ setRegister, setLogin, setAuth }) => {
   };
   return (
     <div className="register  d-flex justify-content-center align-items-center">
-      <div className="d-flex theForm w-50 p-5 flex-column align-items-center gap-2 ">
+      <div className="d-flex theForm w-50 p-5  flex-column align-items-center gap-2 ">
         <h2 className="pb-1 ">Please Sign in</h2>
         <form
           onSubmit={(e) => e.preventDefault()}
