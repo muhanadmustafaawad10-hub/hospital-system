@@ -8,7 +8,7 @@ const Details = ({ setStatus }) => {
   console.log(name);
   console.log(id);
   useEffect(() => {
-    axios.get(`http://localhost:4000/${name}/${id}`).then((res) => {
+    axios.get(`/${name}/${id}`).then((res) => {
       console.log(res.data);
       setelement(res.data);
     });

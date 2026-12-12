@@ -30,7 +30,7 @@ const MainSide = ({
   };
 
   const handleDelete = (id) => {
-    axios.delete(`http://localhost:4000/${name}?id=${id}`).then((res) => {
+    axios.delete(`/${name}?id=${id}`).then((res) => {
       console.log(res);
       getData();
       if (name === "Doctors") {
@@ -63,12 +63,10 @@ const MainSide = ({
   const [SearchData, setSearchData] = useState([]);
   useEffect(() => {
     if (inputValue !== "") {
-      axios
-        .get(`http://localhost:4000/${name}/Search?q=${inputValue}`)
-        .then((res) => {
-          console.log(res.data);
-          setSearchData(res.data);
-        });
+      axios.get(`/${name}/Search?q=${inputValue}`).then((res) => {
+        console.log(res.data);
+        setSearchData(res.data);
+      });
     } else {
       setSearchData([]);
     }

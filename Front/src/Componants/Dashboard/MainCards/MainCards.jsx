@@ -24,7 +24,7 @@ const MainCards = ({ allData, GetgeneralData }) => {
   };
   const SavePatientData = () => {
     axios
-      .post("http://localhost:4000/Patients", {
+      .post("/Patients", {
         data: PatientsState,
       })
       .then((res) => {

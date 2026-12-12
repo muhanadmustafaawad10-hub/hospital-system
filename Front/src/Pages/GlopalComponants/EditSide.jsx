@@ -71,7 +71,7 @@ const EditSide = ({
     setStatus(false);
   };
   const GetEditData = (id) => {
-    axios.get(`http://localhost:4000/${name}/Edit?id=${id}`).then((res) => {
+    axios.get(`/${name}/Edit?id=${id}`).then((res) => {
       console.log(res.data);
       if (name === "Doctors") {
         setDoctorsData({
@@ -124,7 +124,7 @@ const EditSide = ({
     setStatus(false);
     if (name === "Doctors") {
       axios
-        .put(`http://localhost:4000/${name}?id=${id}`, {
+        .put(`/${name}?id=${id}`, {
           data: DoctorsData,
         })
         .then((res) => {
@@ -135,7 +135,7 @@ const EditSide = ({
 
     if (name === "Patients") {
       axios
-        .put(`http://localhost:4000/${name}?id=${id}`, {
+        .put(`/${name}?id=${id}`, {
           data: PatientsData,
         })
         .then((res) => {
@@ -145,7 +145,7 @@ const EditSide = ({
     }
     if (name === "Appointments") {
       axios
-        .put(`http://localhost:4000/${name}?id=${id}`, {
+        .put(`/${name}?id=${id}`, {
           data: AppointData,
         })
         .then((res) => {

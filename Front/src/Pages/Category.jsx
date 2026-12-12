@@ -58,7 +58,7 @@ const Category = ({
       );
       if (!states) {
         axios
-          .post("http://localhost:4000/Doctors", {
+          .post("/Doctors", {
             data: DoctorsData,
           })
           .then((res) => {
@@ -76,7 +76,7 @@ const Category = ({
     }
     if (name === "Patients") {
       axios
-        .post("http://localhost:4000/Patients", {
+        .post("/Patients", {
           data: PatientsData,
         })
         .then((res) => {
@@ -140,7 +140,7 @@ const Category = ({
 
       if (states === false && periodState === true) {
         axios
-          .post("http://localhost:4000/Appointments", {
+          .post("/Appointments", {
             data: AppointData,
           })
           .then((res) => {
@@ -195,7 +195,7 @@ const Category = ({
 
   const [DoctorTemp, setDoctorTemp] = useState([]);
   useEffect(() => {
-    axios.get(`http://localhost:4000/Doctors`).then((res) => {
+    axios.get(`/Doctors`).then((res) => {
       setDoctorTemp(res.data);
     });
   }, [location]);
@@ -204,7 +204,7 @@ const Category = ({
     console.log(allData);
   }, [allData]);
   const getData = () => {
-    axios.get(`http://localhost:4000/${name}`).then((res) => {
+    axios.get(`/${name}`).then((res) => {
       setallData((prev) => {
         return { ...prev, [name]: res.data };
       });

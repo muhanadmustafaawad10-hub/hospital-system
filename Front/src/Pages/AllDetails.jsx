@@ -10,7 +10,7 @@ const AllDetails = ({ setStatus }) => {
   console.log(query);
   const [allDetails, setallDetails] = useState([]);
   useEffect(() => {
-    axios.get(`http://localhost:4000/${name}/Search?q=${query}`).then((res) => {
+    axios.get(`/${name}/Search?q=${query}`).then((res) => {
       console.log(res.data);
       setallDetails(res.data);
     });

@@ -49,7 +49,7 @@ function App() {
 
   const GetgeneralData = () => {
     const allpromises = StatusData.map((ele, index) => {
-      return axios.get(`http://localhost:4000/${ele}`).then((res) => {
+      return axios.get(`/${ele}`).then((res) => {
         return { [ele]: res.data };
       });
     });
@@ -85,7 +85,7 @@ function App() {
         return { ...ele, status: value };
       });
       axios
-        .put(`http://localhost:4000/Doctors/status`, {
+        .put(`/Doctors/status`, {
           data: smailar,
         })
         .then((res) => {
@@ -106,7 +106,7 @@ function App() {
   //   });
 
   //   axios
-  //     .put("http://localhost:4000/Doctors/status", {
+  //     .put("/Doctors/status", {
   //       data: updatedDoctors,
   //     })
   //     .then(() => {

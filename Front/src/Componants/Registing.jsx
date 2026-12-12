@@ -21,7 +21,7 @@ const Registing = ({ setRegister, setLogin, setAuth }) => {
       input.adress !== ""
     ) {
       axios
-        .post(`http://localhost:4000/Form/Register`, {
+        .post(`/Form/Register`, {
           data: input,
         })
         .then((res) => {
@@ -39,7 +39,7 @@ const Registing = ({ setRegister, setLogin, setAuth }) => {
   const handleLogin = () => {
     if (input.email !== "" && input.password !== "") {
       axios
-        .post("http://localhost:4000/Form/Login", {
+        .post("/Form/Login", {
           data: input,
         })
         .then((res) => {
