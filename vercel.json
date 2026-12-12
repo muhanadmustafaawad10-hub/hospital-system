@@ -1,0 +1,52 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "front": {
+      "root": "Front",
+      "framework": "vite",
+      "rewrites": [
+        {
+          "source": "/(.*)",
+          "destination": "/index.html"
+        }
+      ]
+    },
+    "back": {
+      "root": "Back",
+      "entrypoint": "index.js"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/Doctors/:path*",
+      "destination": {
+        "service": "back"
+      }
+    },
+    {
+      "source": "/Patients/:path*",
+      "destination": {
+        "service": "back"
+      }
+    },
+    {
+      "source": "/Appointments/:path*",
+      "destination": {
+        "service": "back"
+      }
+    },
+    {
+      "source": "/Form/:path*",
+      "destination": {
+        "service": "back"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "front"
+      }
+    }
+  ]
+}
