@@ -15,7 +15,7 @@ import Details from "./Pages/Details";
 import AllDetails from "./Pages/AllDetails";
 
 function App() {
-  const [Auth, setAuth] = useState(false);
+  const [Auth, setAuth] = useState(true);
   const [RegisterName, setRegister] = useState("");
   const [LoginName, setLogin] = useState("");
   const [Toggle, setToggle] = useState(false);
