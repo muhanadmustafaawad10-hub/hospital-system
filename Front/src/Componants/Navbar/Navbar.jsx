@@ -33,7 +33,7 @@ const Navbar = ({ Toggle, setToggle }) => {
         <span>
           <MdLocalHospital />
         </span>
-        <h5 className="m-0 p-0 fw-bold">Hospital System</h5>
+        <h5 className="m-0 p-0 fw-bold">Mohanad's Hospital</h5>
       </div>
 
       <ul className="mt-5 p-0">
