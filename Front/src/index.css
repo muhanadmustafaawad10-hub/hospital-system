@@ -183,7 +183,7 @@ button {
   } */
   .opening {
     cursor: pointer;
-    animation: menuPulse 0.9s infinite;
+    animation: menuPulse 1.6s ease-out infinite;
     border-radius: 50%;
   }
 
@@ -194,11 +194,11 @@ button {
 
   @keyframes menuPulse {
     0% {
-      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0.9);
+      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0.8);
     }
 
-    70% {
-      box-shadow: 0 0 0 20px rgba(91, 140, 201, 0);
+    60% {
+      box-shadow: 0 0 0 14px rgba(91, 140, 201, 0);
     }
 
     100% {
