@@ -183,26 +183,26 @@ button {
   } */
   .opening {
     cursor: pointer;
+    animation: menuPulse 0.9s infinite;
     border-radius: 50%;
-    animation: listAttention 1.5s infinite;
   }
 
   .opening svg {
     font-size: xx-large;
     fill: var(--primary);
-    filter: drop-shadow(0 0 5px rgba(91, 140, 201, 0.8));
   }
 
-  @keyframes listAttention {
-    0%,
-    100% {
-      transform: scale(1);
-      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0.7);
+  @keyframes menuPulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0.9);
     }
 
-    50% {
-      transform: scale(1.15);
-      box-shadow: 0 0 0 15px rgba(91, 140, 201, 0);
+    70% {
+      box-shadow: 0 0 0 20px rgba(91, 140, 201, 0);
+    }
+
+    100% {
+      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0);
     }
   }
   /*---*/
