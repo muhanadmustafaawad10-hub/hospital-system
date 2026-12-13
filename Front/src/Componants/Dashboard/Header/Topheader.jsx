@@ -27,7 +27,7 @@ const Topheader = ({ RegisterName, LoginName }) => {
           <span>
             <IoNotifications />
           </span>
-          <span onClick={() => setToggle(!Toggle)}>
+          <span className="cg" onClick={() => setToggle(!Toggle)}>
             <CgProfile />
           </span>
           <span>

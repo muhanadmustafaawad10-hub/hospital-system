@@ -183,7 +183,7 @@ button {
   } */
   .opening {
     cursor: pointer;
-    animation: menuPulse 1.6s ease-out infinite;
+    animation: menuPulse 1.4s ease-out infinite;
     border-radius: 50%;
   }
 
@@ -194,15 +194,15 @@ button {
 
   @keyframes menuPulse {
     0% {
-      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0.8);
+      box-shadow: 0 0 0 0 rgba(55, 125, 210, 1);
     }
 
     60% {
-      box-shadow: 0 0 0 14px rgba(91, 140, 201, 0);
+      box-shadow: 0 0 0 18px rgba(55, 125, 210, 0);
     }
 
     100% {
-      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0);
+      box-shadow: 0 0 0 0 rgba(55, 125, 210, 0);
     }
   }
   /*---*/
