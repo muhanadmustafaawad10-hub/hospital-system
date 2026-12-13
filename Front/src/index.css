@@ -156,6 +156,33 @@ button {
   .opening {
     display: block;
   }
+  /*----*/
+  .opening {
+    cursor: pointer;
+    animation: menuPulse 1.8s infinite;
+    border-radius: 50%;
+  }
+
+  .opening svg {
+    font-size: xx-large;
+    fill: var(--primary);
+  }
+
+  @keyframes menuPulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0.6);
+    }
+
+    70% {
+      box-shadow: 0 0 0 12px rgba(91, 140, 201, 0);
+    }
+
+    100% {
+      box-shadow: 0 0 0 0 rgba(91, 140, 201, 0);
+    }
+  }
+
+  /*---*/
   .Nav {
     clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
     transition: 0.3s ease-in-out;
