@@ -95,7 +95,7 @@
 } */
 .cg {
   cursor: pointer;
-  animation: cgPulse 2s ease-out infinite;
+  animation: cgPulse 1.7s ease-out infinite;
   border-radius: 50%;
 }
 
